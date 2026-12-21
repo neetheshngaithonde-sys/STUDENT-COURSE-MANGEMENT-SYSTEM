@@ -19,8 +19,8 @@ LearnPulse is a full-stack academic web platform designed to streamline course d
 | **Week 6** | CRUD operations, queries & filtering | **COMPLETED** | Complete RESTful CRUD APIs for all resources, category filtering, search queries, capacity tracking. |
 | **Week 7** | Authentication, Bcrypt, JWT & Security | **COMPLETED** | Bcrypt password hashing, JWT bearer tokens, role authorization (`student` vs `admin`), route protection. |
 | **UI/UX** | Modern Frontend Interface | **COMPLETED** | High-end glassmorphic SPA with course catalog, live search, student learning hub, and admin management center. |
-| **Week 8** | Advanced security, validation, logging | *Upcoming* | Rate limiting, input validation sanitization, Winston logging. |
-| **Week 9** | Production frontend-backend integration | *Upcoming* | Production builds, automated integration test suites. |
+| **Week 8** | Advanced security, validation, logging | *COMPLETED* | Rate limiting, input validation sanitization, Winston logging. |
+| **Week 9** | Production frontend-backend integration | *COMPLETED* | Production builds, automated integration test suites. |
 | **Week 10**| Cloud deployment & finalization | *Upcoming* | Cloud deployment (Render/Vercel/Atlas), final presentation. |
 
 ---
